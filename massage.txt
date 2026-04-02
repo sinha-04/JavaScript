@@ -1,0 +1,700 @@
+var a = 10;
+console.log('Hii', a)
+var a = 12;
+a = 14;
+
+console.log(a)
+var a;
+
+// let b = 10; not allowed
+// let b = 12; not allowed
+b = 16;
+
+// const c = 12; not allowed
+c = 15;
+console.log(c)
+// const c = 13; not allowed
+
+ECMAScript
+
+const x = 12;
+const y = 13;
+const z = x + y;
+console.log(z)
+
+const a = 19;
+const b = 19;
+
+ const c = parseInt(prompt('Enter the time: '))  
+
+// const c = Date.now()
+
+if (6 <= c && c <= 12) {
+    console.log(`Good Morning`)
+} else if (12 <= c && c <= 16) {
+    console.log(`GD AfterNoon`)
+} else if (16 < c && c <= 20) {
+    console.log(`GD Evening`)
+} else if ((20 < c && c <= 24) || (1 <= c && c < 6)) {
+    console.log(`GD night`)
+} else if (c > 24) {
+    console.log(`Enter Valid Time`)
+}
+
+if (a >= b) {
+    console.log(`A is Greater`)
+} else if (b >= a) {
+    console.log(`B is Greater`)
+} else {
+    console.log(`Both are Equal`)
+}
+
+const fname = 'reshab'
+console.log(fname)
+
+console.log(fname)
+
+const data = ['Reshab', 'Kumar', 'Bihar']
+console.log(typeof (data))
+
+const obj = {
+    fname: "Reshab",
+    lanme: "Kumar",
+    city: "Vaishali",
+    state: "Bihar",
+};
+
+console.log(obj.city);
+
+const facultyOfCodingThinker = [
+    {
+        faculty_id: 1,
+        faculty_name: "Reshab Kumar",
+        faculty_subject: "FSD",
+    },
+    {
+        faculty_id: 2,
+        faculty_name: "Ravi Kumar",
+        faculty_subject: "Java FSD",
+    },
+    {
+        faculty_id: 3,
+        faculty_name: "Baibhav Kumar",
+        faculty_subject: "HTML",
+    },
+];
+
+console.log(facultyOfCodingThinker[1].faculty_subject);
+const obj = {
+    fname: 'vaibhav',
+    lname: 'choudhary',
+    city: 'narmadapuram',
+    state: 'mp'
+}
+
+console.log(typeof (obj))
+
+const obj = {
+    fname: 'vaibhav',
+    lname: 'choudhary',
+    city: 'narmadapuram',
+    state: 'mp'
+}
+
+console.log(typeof (obj))
+
+const facultyOfCodingThinker = [
+    {
+        faculty_id: 1,
+        faculty_name: 'vaibhav',
+        faculty_sub: 'fsd'
+    },
+    {
+        faculty_id: 1,
+        faculty_name: 'vaibhav',
+        faculty_sub: 'fsd'
+    },
+    {
+        faculty_id: 1,
+        faculty_name: 'vaibhavc',
+        faculty_sub: 'fsd'
+    },
+    {
+        faculty_id: 1,
+        faculty_name: 'vaibhav',
+        faculty_sub: 'fsd'
+    }
+
+]
+
+console.log(facultyOfCodingThinker[2].faculty_name)
+
+const studentDetails = [{
+    student_id: 49,
+    student_name: 'vaibhav',
+    student_sub: 'Science'
+
+},
+{
+    student_id: 27,
+    student_name: 'Ayush',
+    student_sub: 'Science'
+
+},
+{
+    student_id: 69,
+    student_name: 'Priyansh',
+    student_sub: 'Science'
+}
+]
+
+console.log(studentDetails[1]);
+console.log(studentDetails[2].student_id);
+
+
+1.
+let a=15;
+if(a%2==0){
+    console.log('even');
+}else{
+    console.log('odd');
+}
+
+2.
+let a = -9;
+
+if (a < 0) {
+    console.log('negative');
+} else if (a == 0) {
+    console.log('zero');
+} else {
+    console.log('positive');
+}
+3.
+for(let i=1;i<=10;i++){
+    console.log(i);
+    
+}
+4.
+for(let i=1;i<=50;i++){
+    if(i%5==0){
+        console.log(i);
+        
+    }
+}
+5.
+for (let i = 1; i <= 100; i++) {
+    if (i % 3 == 0 && i % 5 == 0) {
+        console.log("FizzBuzz");
+    } else if (i % 3 == 0) {
+        console.log("Fizz");
+    } else if (i % 5 == 0) {
+        console.log("Buzz");
+    } else {
+        console.log(i);
+    }
+}
+
+6.
+const arr=[1,2,3,4,5]
+let sum=0
+for(let i=0;i<arr.length;i++){
+    sum+=arr[i]
+}
+console.log(sum);
+7.
+let a = 70;
+
+if (a >= 90) {
+    console.log("A");
+} else if (a >= 80) {
+    console.log("B");
+} else if (a >= 70) {
+    console.log("C");
+} else if (a >= 40) {
+    console.log("D");
+} else {
+    console.log("E");
+}
+
+8.
+
+let a = 'vaibhav'
+let count = 0
+
+for (let ind = 0; ind < a.length; ind++) {
+    if (a[ind] == 'a' || a[ind] == 'e' || a[ind] == 'i' || a[ind] == 'o' || a[ind] == 'u') {
+        count++;
+    }
+
+}
+console.log("Vowels in String is:" + count);
+
+9.
+const number=7;
+let isprime=true;
+if(number<=1){
+    isprime=false;
+}
+
+for(let i=2;i<=number/2;i++){
+    if(number%i==0){
+        isprime=false;
+        break;
+    }
+}
+
+if(isprime){
+    console.log("Yes,it is a Prime Number");
+    
+}else{
+    console.log("No,It is not a Prime Number");
+    
+}
+
+10.
+const arr = [1, 2, 3, 4, 5]
+let max = arr[0]
+
+for (let i = 0; i < arr.length; i++) {
+    if (arr[i] > max) {
+        max = arr[i]
+    }
+}
+console.log('Largest element is:' + max);
+
+
+
+
+
+Ternary oprater.././../././
+
+1st type///...
+
+const age = parseInt(prompt("Enter the age: "))
+if(age>18) {
+    console.log("Adult")
+} else {
+    console.log("Minor")
+}
+
+2nd type
+
+
+const age = parseInt(prompt("Enter the age: "))
+if(age>18) {
+    console.log("Adult")
+} else {
+    console.log("Minor")
+}
+
+Nullishi Coalescinng ////../././././././
+
+const age = parseInt(prompt("Enter the age: "))
+if(age>18) {
+    console.log("Adult")
+} else {
+    console.log("Minor")
+}
+
+doubt././.././.
+
+const age = parseInt(prompt("Enter the age: "))
+if(age>18) {
+    console.log("Adult")
+} else {
+    console.log("Minor")
+}
+
+same doubte././././/./././.././/
+
+let age = parseInt(prompt("Enter the age: "));
+console.log(typeof(age))
+let check = (age > 18) ? "Adult" : "Minor"
+console.log(check)
+
+
+
+for date and time/./././././././.
+
+let day;
+
+switch(new Date().getDay()) {
+case 0:
+    console.log("Sunday")
+    break
+    case 4:
+        console.log("Thursday")
+        break
+        
+}
+
+Callback Function........
+
+
+setTimeout(() => {
+    console.log('Hello First')
+},1000) 
+
+setTimeout(() => {
+    console.log('Hello 2nd')
+},2000) 
+
+setTimeout(() => {
+    console.log('Hello 3rd')
+},3000) 
+
+
+setTimeout(() => {
+    console.log('Hello 4th')
+},1000) 
+
+
+setTimeout(() => {
+    console.log('Hello 5th')
+}) 
+
+
+
+2nd QUEstion./././././././././././.
+
+
+setTimeout(() => {
+    console.log('First')
+    setTimeout(() => {
+        console.log('2nd')
+        setTimeout(() => {
+            console.log('3rd')
+        },2000)
+    },3000)
+},1000)
+
+
+OTP GENRATE ////./././././././././
+
+
+
+console.log(Math.floor(1000000 * Math.random() + 6000000));
+
+
+ALPHABET OTP/././././././.../././././.
+
+
+let alphabet = '';
+function randomString() {
+    let alp = 'QWERTYUIOPLKJHGFDSAZXCVBNM'
+    
+     alphabet = alp.charAt(Math.floor(Math.random()))
+      alphabet1 = alp.charAt(Math.floor(Math.random()))
+      return alphabet + alphabet1
+}
+console.log(randomString())
+
+
+let alphabet = '';
+function randomString() {
+    let alp = 'QWERTYUIOPLKJHGFDSAZXCVBNM'
+    
+     alphabet = alp.charAt(Math.floor(Math.random()))
+      alphabet1 = alp.charAt(Math.floor(Math.random()))
+      return alphabet + alphabet1
+}
+
+const num = parseInt(Math.random() * 9000)
+const data = randomString() + num
+
+console.log(randomString() + data)
+
+
+MIXED OTP GENRATE/./././../././/././././././
+
+
+let alphabet = '';
+function randomString() {
+    let alp = 'QWERTYUIOPLKJHGFDSAZXCVBNM'
+    
+     alphabet = alp.charAt(Math.floor(Math.random()))
+      alphabet1 = alp.charAt(Math.floor(Math.random()))
+      return alphabet + alphabet1
+}
+
+
+
+console.log(parseInt(Math.random() * 80)+ randomString() + parseInt(Math.random() * 60 ))
+
+
+const data = new Set([1,2,3,4,5,6])
+
+const data1 = new Set([4,5,6,7])
+
+const c = data.difference(data1)
+
+console.log(data.add(data1))
+console.log(data.delete(7))
+console.log(data)
+console.log(data.has(data1))
+console.log(data.size)
+
+PASSWORD REGEX /././././././././.././.
+
+
+let password = 'Akash@0404'
+let passwordRegex = /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[!@#$%^&*()_+\-=\[\]{}|\\:;"'<>,.?/]).{8,}$/
+
+const test = passwordRegex.test(password)
+console.log(test)
+
+
+PHONE REGEX ././/./././.../././././././.
+
+let phone = '7880011541'
+let phoneRegex = /^(\+91[\-\s]?)?[0?]{0,2}?[6-9]\d{9}$/
+
+const test = phoneRegex.test(phone)
+console.log(test)
+
+
+CALCULATOR/.//././././.
+
+const input = parseInt(prompt(''))
+const input1 = parseInt(prompt(''))
+const oprater = prompt()
+if (oprater == "+") {
+    console.log(input+input1
+    )
+}
+
+
+            ........Form..............
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+
+  </style>
+</head>
+
+<body>
+  <div>
+    <form onsubmit="register(event)">
+      <label>FullName: </label>
+      <input type="text" id="fullname" placeholder="Enter Your FullName" required /><br><br>
+      <label>MobileNumber: </label>
+      <input type="text" id="mobile_number" placeholder="Enter Your MobileNumber" required /><br><br>
+      <label>Email: </label>
+      <input type="email" id="email" placeholder="Enter Your email" required /><br><br>
+      <label>Password: </label>
+      <input type="password" id="password" placeholder="Enter Your password" required /><br><br>
+      <label>City: </label>
+      <input type="text" id="city" placeholder="Enter Your city" required /><br><br>
+      <label>State: </label>
+      <input type="text" id="state" placeholder="Enter Your State" required />
+      <button type="submit">Register</button>
+    </form>
+  </div>
+  <script>
+    function register(event) {
+      event.preventDefault()
+      const fullname = document.getElementById("fullname").value
+      const mobile_number = document.getElementById("mobile_number").value
+      const email = document.getElementById("email").value
+      const password = document.getElementById("password").value
+      const city = document.getElementById("city").value
+      const state = document.getElementById("state").value
+
+      const passwordRegex = /^(?=.*\d)(?=.*[!@#$%^&*])(?=.*[a-z])(?=.*[A-Z]).{8,}$/;
+      const mobileRegex = /^(?:(?:\+|0{0,2})91(\s*|[\-])?|[0]?)?([6789]\d{2}([ -]?)\d{3}([ -]?)\d{4})$/
+
+      if (passwordRegex.test(password) && mobileRegex.test(mobile_number)) {
+        const data = { fullname: fullname, mobile_number: mobile_number, email: email, password: password, city: city, state: state }
+        alert('Form Submitted', data)
+      } else {
+        alert('Wrong Format')
+      }
+
+
+    }
+  </script>
+</body>
+
+</html> 
+
+
+new form //././././././././.
+
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+  <style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  div {
+    background: #ffffff;
+    padding: 30px 35px;
+    width: 100%;
+    max-width: 420px;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  label {
+    font-size: 14px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: #333;
+  }
+
+  input {
+    padding: 10px 12px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    outline: none;
+    font-size: 14px;
+    transition: 0.3s;
+  }
+
+  input:focus {
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.15);
+  }
+
+  br {
+    display: none;
+  }
+
+  label + input {
+    margin-bottom: 16px;
+  }
+
+  button {
+    margin-top: 10px;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    background: linear-gradient(135deg, #4f46e5, #06b6d4);
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+  }
+</style>
+
+</head>
+
+<body>
+  <div>
+    <form onsubmit="register(event)">
+      <label>FullName: </label>
+      <input type="text" id="fullname" placeholder="Enter Your FullName" required /><br><br>
+      <label>MobileNumber: </label>
+      <input type="text" id="mobile_number" placeholder="Enter Your MobileNumber" required /><br><br>
+      <label>Email: </label>
+      <input type="email" id="email" placeholder="Enter Your email" required /><br><br>
+      <label>Password: </label>
+      <input type="password" id="password" placeholder="Enter Your password" required /><br><br>
+      <label>City: </label>
+      <input type="text" id="city" placeholder="Enter Your city" required /><br><br>
+      <label>State: </label>
+      <input type="text" id="state" placeholder="Enter Your State" required />
+      <button type="submit">Register</button>
+    </form>
+  </div>
+  <script>
+    function register(event) {
+      event.preventDefault()
+      const fullname = document.getElementById("fullname").value
+      const mobile_number = document.getElementById("mobile_number").value
+      const email = document.getElementById("email").value
+      const password = document.getElementById("password").value
+      const city = document.getElementById("city").value
+      const state = document.getElementById("state").value
+
+      const passwordRegex = /^(?=.*\d)(?=.*[!@#$%^&*])(?=.*[a-z])(?=.*[A-Z]).{8,}$/;
+      const mobileRegex = /^(?:(?:\+|0{0,2})91(\s*|[\-])?|[0]?)?([6789]\d{2}([ -]?)\d{3}([ -]?)\d{4})$/
+
+      if (passwordRegex.test(password) && mobileRegex.test(mobile_number)) {
+        const data = { fullname: fullname, mobile_number: mobile_number, email: email, password: password, city: city, state: state }
+        alert('Form Submitted', data)
+      } else {
+        alert('Wrong Format')
+      }
+
+
+    }
+  </script>
+</body>
+
+</html>
+
+
+const arr = [1, 2, 3, 1, 5, 6, 7, 2, 3, 4, 8, 9, 7, 5, 3]
+let arr1 = []
+for (let i = 0; i < arr.length; i++) {
+    let check = true;
+    for (let j = i + 1; j < arr.length; j++) {
+        if (arr[i] === arr[j]) {
+            check = false;
+        }
+    }
+    if (check == true) {
+        arr1.push(arr[i]);
+    }
+}
+
+console.log(arr1)
+
+// [1,2,3,4,5,6,7,8,9]
+
+
+const arr = [10, 20, 30, 40]
+
+function getSecondLargest(arr) {
+    let n = arr.length;
+
+    arr.sort((a, b) => a - b);
+
+    for (let i = n - 2; i >= 0; i--) {
+
+        if (arr[i] !== arr[n - 1]) {
+            return arr[i];
+        }
+
+    }
+    return -1;
+}
+console.log(getSecondLargest(arr));

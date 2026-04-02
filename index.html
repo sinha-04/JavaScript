@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="Get.css">
+
+  <title>To Do App</title>
+</head>
+
+<body>
+  <div id="container">
+    <h2>ToDo App</h2>
+    <input id="todo" placeholder="Enter your to do here........" required />
+    <br>
+    <button onclick="addToDO()">Add ToDO</button>
+    <ul id="displayTodo"></ul>
+  </div>
+
+
+
+  <script>
+    let arr = []
+    function addToDO() {
+      const todo = document.getElementById('todo').value
+      if (!todo.trim()) {
+        return
+      }
+      arr.push(todo)
+      display()
+      document.getElementById('todo').value = ""
+    }
+
+    function display() {
+      const parentEl = document.getElementById('displayTodo')
+      parentEl.innerHTML = ""
+      arr.forEach((item, index) => {
+        const li = document.createElement('li')
+        const check = document.createElement("input")
+        check.type = 'checkbox'
+        li.textContent = item
+        const edit = document.createElement("button")
+        edit.textContent = "Edit"
+        const but = document.createElement('button')
+        but.textContent = "Delete"
+
+        edit.onclick = function () {
+          const value = prompt("Enter the Value", item)
+          if (!value) return
+          arr[index] = value.trim()
+          display()
+        }
+        but.onclick = function () {
+          arr.splice(index, 1)
+          display()
+        }
+        li.appendChild(check)
+        li.appendChild(edit)
+        li.appendChild(but)
+        parentEl.appendChild(li)
+
+
+      })
+    }
+  </script>
+</body>
+
+</html>
+﻿ 
